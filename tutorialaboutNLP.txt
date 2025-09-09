@@ -1,0 +1,10 @@
+What is NLP?
+NLP is a field of Artificial Intelligence (AI) that allows computers to process and analyze human language data, whether in text or speech form.
+
+Data Preparation (Preprocessing):
+Tokenization : Breaking down text into smaller units (tokens) such as words, phrases, or subword units.
+Lowercasing : Converting all text to lowecase for uniformity.
+Stopword Removal : Eliminating common words (e.g: "the", "is", "and")
+Punctuation Removal : Removing punctuation marks.
+Stemming/Lemmatization : Reducing words to their base or root from (e.g:)
+Text Normalization : Standarizing text format, including handlinmg spell
